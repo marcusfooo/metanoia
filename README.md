@@ -1,0 +1,18 @@
+# Metanoia.ai · Catholic Daily
+
+[Open the free browser testing edition](https://marcusfooo.github.io/metanoia/). Start with **Summary**, choose your diocese, and tap a saint’s name when **Read about the saint** is shown. The excerpts come from the historical Catholic sources cited beside each passage. Some celebrations have no excerpt.
+
+The hosted pilot contains the four main tabs, Scripture for study, selected texts for the Hours and a snapshot of parish schedules. Check Mass times and obligations with your parish. Singapore uses General Roman daily Scripture alongside local observances.
+
+## Privacy during testing
+
+- Use sample text in Journal. It stays in the open page and disappears on reload. Settings and reading position may persist in the browser.
+- Nearby search requests location on demand and computes distances in the browser. Opening external links visits another provider. The hosting service receives ordinary web requests.
+- No accounts, advertising, analytics or checkout. Please share feedback through the channel where you received the test link. Omit location, private notes and other personal information.
+
+## Hosting
+
+The Pages workflow verifies and unpacks the browser build, verifies the pinned model downloaded at build time, then publishes only the public folder. The workflow fetches a short window of [The Daily Missal](https://thedailymissal.com/developers) readings centrally and deploys the resulting static pages twice daily. No credentials or custom secrets are required. The public reading cache expires after a day. If runs fail or stop, use the Actions tab to inspect and rerun the workflow.
+
+Readings use the World English Bible. [eBible.org](https://ebible.org/) supplies the two Bible editions for study. Related verses adapt [OpenBible.info](https://www.openbible.info/labs/cross-references/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with verse mapping and filtering. Additional third-party notices are included in [the app](https://marcusfooo.github.io/metanoia/lectio/licenses.txt).
+
