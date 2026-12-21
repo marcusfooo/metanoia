@@ -6,7 +6,8 @@ The hosted pilot contains the four main tabs, Scripture for study, selected text
 
 ## Privacy during testing
 
-- Use sample notes and images in Journal. One photo per date stays in the open tab alongside the note. Both disappear on reload. Settings and reading position may persist in the browser.
+- Choose a journal passphrase of at least 12 characters. Notes and one resized photo per date are encrypted locally in this browser. The app never uploads them or your passphrase. Wait for **Saved on this device** before closing. Use **Lock** to hide entries and journal dots. After a refresh, unlock using the same browser profile.
+- Avoid private browsing. There is no sync, cloud backup or passphrase recovery. Losing your passphrase or clearing this site’s storage can permanently remove access. Use fictional entries while testing. Settings and reading position may persist separately.
 - Mark a date in Calendar with an Adoration, Lectio or Mass sticker. The count covers Sunday through Saturday. Stickers clear on reload unless you choose **Keep stickers**. Saved stickers are unencrypted and other pages on this host may read them. Use **Stop saving** to erase the saved copy.
 - Nearby search requests location on demand and computes distances in the browser. Opening external links visits another provider. The hosting service receives ordinary web requests.
 - No accounts, advertising, analytics or checkout. Please share feedback through the channel where you received the test link. Omit location, private notes and other personal information.
