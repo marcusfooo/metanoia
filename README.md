@@ -6,7 +6,8 @@ The hosted pilot contains the four main tabs, Scripture for study, selected text
 
 ## Privacy during testing
 
-- Use sample text in Journal. It stays in the open page and disappears on reload. Settings and reading position may persist in the browser.
+- Use sample notes and images in Journal. One photo per date stays in the open tab alongside the note. Both disappear on reload. Settings and reading position may persist in the browser.
+- Mark a date in Calendar with an Adoration, Lectio or Mass sticker. The count covers Sunday through Saturday. Stickers clear on reload unless you choose **Keep stickers**. Saved stickers are unencrypted and other pages on this host may read them. Use **Stop saving** to erase the saved copy.
 - Nearby search requests location on demand and computes distances in the browser. Opening external links visits another provider. The hosting service receives ordinary web requests.
 - No accounts, advertising, analytics or checkout. Please share feedback through the channel where you received the test link. Omit location, private notes and other personal information.
 
