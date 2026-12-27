@@ -4,6 +4,8 @@
 
 The hosted pilot contains the four main tabs, Scripture for study, selected texts for the Hours and a snapshot of parish schedules. Check Mass times and obligations with your parish. Singapore uses General Roman daily Scripture alongside local observances.
 
+Use the sun or moon in the header to choose **System**, **Light** or **Dark**. The app follows the device by default and remembers your choice in this browser.
+
 ## Reading and prayer
 
 - Tap two verses in **Bible** to select a passage. In Lectio divina, add a verse at either end. Red letters follow the [World English Bible](https://ebible.org/eng-web-c/) publisher’s speech markers. Douay-Rheims has no speaker markup.
