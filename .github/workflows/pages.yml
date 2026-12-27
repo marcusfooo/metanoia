@@ -29,7 +29,7 @@ jobs:
           package-manager-cache: false
       - name: Verify and unpack the reviewed web app
         run: |
-          echo '4afe2200105067883f0a7a7e93723ab49d647665ce16fffc135e82cfb02c8243  site.tar.gz' | sha256sum -c -
+          echo 'ea7368827145aa9f19ee9d8e2250e4616ef8d5acfaab3265545789b9e8b9ec32  site.tar.gz' | sha256sum -c -
           tar -xzf site.tar.gz
       - name: Fetch the pinned on-device model
         run: |

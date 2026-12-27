@@ -4,7 +4,7 @@
 
 The hosted pilot contains the four main tabs, Scripture for study, selected texts for the Hours and a snapshot of parish schedules. Check Mass times and obligations with your parish. Singapore uses General Roman daily Scripture alongside local observances.
 
-Use the sun or moon in the header to choose **System**, **Light** or **Dark**. The app follows the device by default and remembers your choice in this browser.
+Use the sun, moon or **Aa** in the header to choose **System**, **Light** or **Dark**. Choose **Serif** (Source Serif 4) or **Sans** (Source Sans 3) and adjust the text size with **A−** and **A+**. The Bible, Mass readings, prayers and Office share your reading preferences. The browser saves them on this device.
 
 ## Reading and prayer
 
